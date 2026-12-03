@@ -2,21 +2,21 @@ class P6a < Formula
   desc "Command-line tool to manage and sync your event photos from Partoska"
   homepage "https://www.partoska.com/p6a"
   license "MIT"
-  version "2.2.0"
+  version "2.3.0"
 
   on_macos do
     url "https://github.com/partoska/p6a-cmd/releases/download/v#{version}/p6a_#{version}_darwin_universal"
-    sha256 "ecd0e1f83491e23dafc749ed95d16971a1be4880c8f3ef3986733d91837d1a9d"
+    sha256 "e88dc8e69e8824c0811dd79ab8b11ca3103d681a59f1a79d00b1aaf23dee5605"
   end
 
   on_linux do
     on_intel do
       url "https://github.com/partoska/p6a-cmd/releases/download/v#{version}/p6a_#{version}_linux_amd64"
-      sha256 "715562e3439cc50e669d198a7b6f0c99badcc493a19fa3dad30a38d4f227c606"
+      sha256 "f367d25eda7409d2f9db302f2de06b660e760d03f7edab5be770c9ba9929d6f0"
     end
     on_arm do
       url "https://github.com/partoska/p6a-cmd/releases/download/v#{version}/p6a_#{version}_linux_arm64"
-      sha256 "d2d173b5dc4d8fa5375afabb2d8a692a5dc9cc0d0bcf70414f634410bb7e6909"
+      sha256 "54ca2796eebcbc736cee780dfae10f89350c136caeeb595cecbe0510592c2baa"
     end
   end
 
