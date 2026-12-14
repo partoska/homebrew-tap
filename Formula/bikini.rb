@@ -2,21 +2,21 @@ class Bikini < Formula
   desc "Query and edit INI files from the command line"
   homepage "https://lab.partoska.com/bikini"
   license "MIT"
-  version "2.0.2"
+  version "2.1.0"
 
   on_macos do
     url "https://github.com/partoska/bikini/releases/download/v#{version}/bikini_#{version}_darwin_universal"
-    sha256 "67ae61516edbc0b6aed7e62190206e4180a3d8dd93508be9b5d63ec19d7af8e0"
+    sha256 "e721cb311ffa3ba8535a626622bcff3fdb21d3360a2ca358a66d2f93f7d1a1e4"
   end
 
   on_linux do
     on_intel do
       url "https://github.com/partoska/bikini/releases/download/v#{version}/bikini_#{version}_linux_amd64"
-      sha256 "df243ce36a7869350277c34fd7f3e872e02a32ec121a12c70e1b8982edea21bd"
+      sha256 "9b6dd92329f7487eef82202ede0bd46f0224fe5a54d67f2a99ca05ac4b2a771d"
     end
     on_arm do
       url "https://github.com/partoska/bikini/releases/download/v#{version}/bikini_#{version}_linux_arm64"
-      sha256 "6db9ac91dd9815a326adef0c63840eb1a0d3e05ccd5311b6f654f6301517396a"
+      sha256 "b3ff24d402b24376a758e703975add1a00920c9f93a631246808e973341c588b"
     end
   end
 
