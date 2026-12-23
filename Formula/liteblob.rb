@@ -6,17 +6,17 @@ class Liteblob < Formula
 
   on_macos do
     url "https://github.com/partoska/liteblob/releases/download/v#{version}/liteblob_#{version}_darwin_universal"
-    sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+    sha256 "4dc980b6c82c553153899b66fc6808872381e9fe0bbf8777a5e1d633968db777"
   end
 
   on_linux do
     on_intel do
       url "https://github.com/partoska/liteblob/releases/download/v#{version}/liteblob_#{version}_linux_amd64"
-      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+      sha256 "6e042ca6aca87ae5c307f9bbf68cdf6b1a59ebfc4388a5e4201f9b0154fe7085"
     end
     on_arm do
       url "https://github.com/partoska/liteblob/releases/download/v#{version}/liteblob_#{version}_linux_arm64"
-      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+      sha256 "ae034065d53006e37872d2453fc5655f08c8d409e39cc34fc4a66b078516fc3d"
     end
   end
 
