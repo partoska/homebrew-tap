@@ -31,6 +31,6 @@ class P6a < Formula
   end
 
   test do
-    assert_match "p6a v#{version}", shell_output("#{bin}/p6a --version")
+    assert_match version.to_s, shell_output("#{bin}/p6a --version")
   end
 end

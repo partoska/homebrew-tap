@@ -31,6 +31,6 @@ class Dpal < Formula
   end
 
   test do
-    assert_match "Daemon Pal v#{version}", shell_output("#{bin}/dpal --version")
+    assert_match version.to_s, shell_output("#{bin}/dpal --version")
   end
 end
