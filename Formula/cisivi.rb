@@ -2,21 +2,21 @@ class Cisivi < Formula
   desc "Query and edit CSV files from the command line"
   homepage "https://lab.partoska.com/cisivi"
   license "MIT"
-  version "1.1.0"
+  version "1.1.1"
 
   on_macos do
     url "https://github.com/partoska/cisivi/releases/download/v#{version}/cisivi_#{version}_darwin_universal"
-    sha256 "cdec3012a818e29ebbf4d32ba6d88f041b1dfc5b4aeb74e38a08cf627e1496bd"
+    sha256 "19c7ed9a96897955e54328e0a20c07706467581a2bbdcf930c1be2f44c952f0b"
   end
 
   on_linux do
     on_intel do
       url "https://github.com/partoska/cisivi/releases/download/v#{version}/cisivi_#{version}_linux_amd64"
-      sha256 "a49ed2cf42c717c60f88fa4d9d18bc11a0ced2f07c988176310982a6d37ff7d6"
+      sha256 "f2d1b523e6d0d7739a26000d11a68e2b8fff80ff6150a9c9ae0564f548f3577c"
     end
     on_arm do
       url "https://github.com/partoska/cisivi/releases/download/v#{version}/cisivi_#{version}_linux_arm64"
-      sha256 "0e460c040ff843280c8ac782823fd5f5c607d310177f82d8ce4a0382a2210dcc"
+      sha256 "b255d1919f4ce4b496ce24fd1e1425a6aed935b4f51655a37de580c65e50c39b"
     end
   end
 
