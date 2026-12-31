@@ -2,21 +2,21 @@ class Liteblob < Formula
   desc "Simple, streaming object storage"
   homepage "https://lab.partoska.com/liteblob"
   license "AGPL-3.0-or-later"
-  version "2.1.0"
+  version "2.1.1"
 
   on_macos do
     url "https://github.com/partoska/liteblob/releases/download/v#{version}/liteblob_#{version}_darwin_universal"
-    sha256 "fb7b7444ed24453aebc91319b25142a8dce536f887fc50f2de92e68af965affa"
+    sha256 "775e2a3bad15d3363c2ebdd4c9a9fc7edacba3df45c0a11632d864a172a80473"
   end
 
   on_linux do
     on_intel do
       url "https://github.com/partoska/liteblob/releases/download/v#{version}/liteblob_#{version}_linux_amd64"
-      sha256 "83077c9d719af448a2958b158427e45348544e290cb204e68fb54f4e61e755aa"
+      sha256 "7d7b907df8d3075e23cf3aedebbf7d52fb1e4557537add3a578674bafe3a3373"
     end
     on_arm do
       url "https://github.com/partoska/liteblob/releases/download/v#{version}/liteblob_#{version}_linux_arm64"
-      sha256 "d1ce52e3201a8a249c6b4631ffaf8e3bf74d4a5dfa6273e6ff952b73ed83097b"
+      sha256 "a0721391813bdd4218af80909b0d22175f3e59d1f6c93b428c0b632070332a40"
     end
   end
 
